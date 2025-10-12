@@ -5,7 +5,7 @@ function App() {
   return (
     <div style={{ fontFamily: "Arial, sans-serif", padding: 40 }}>
       <h1>My Dummy React Site</h1>
-      <p>This is a minimal React app deployed from Bitbucket to EC2 + Apache.</p>
+      <p>This is a minimal React app deployed from Bitbucket to EC2 + Apache...</p>
 
       <hr />
 
